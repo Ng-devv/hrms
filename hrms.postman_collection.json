@@ -1,0 +1,435 @@
+{
+  "info": {
+    "_postman_id": "3ee3c6fd-7425-42ca-8ff1-2526a8d045be",
+    "name": "hrms",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "23244522",
+    "_collection_link": "https://go.postman.co/collection/23244522-3ee3c6fd-7425-42ca-8ff1-2526a8d045be?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Dashboard Stats",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5000/api/dashboard/stats",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "dashboard",
+            "stats"
+          ]
+        },
+        "description": "Generated from cURL: curl http://localhost:5000/api/dashboard/stats -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY\""
+      },
+      "response": []
+    },
+    {
+      "name": "Auth Login",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"admin@hrms.com\",\"password\":\"Admin@123\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Auth me",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5000/api/auth/me",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "me"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Employees list",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5000/api/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Employee create",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"amit.sharma@hrms.com\",\"password\":\"Employee@123\",\"name\":\"Amit Sharma\",\"phone\":\"9876543210\",\"department\":\"Engineering\",\"designation\":\"Backend Developer\",\"joining_date\":\"2024-06-01\",\"skills\":\"Node.js, MySQL, React\",\"experience_years\":3}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Employee delete",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"John Doe\",\"phone\":\"9999999999\",\"department\":\"Engineering\",\"designation\":\"Senior Developer\",\"joining_date\":\"2023-01-10\",\"skills\":\"Node.js, React\",\"experience_years\":5}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/employees/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Employee Update",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"John Doe\",\"phone\":\"9999999999\",\"department\":\"Engineering\",\"designation\":\"Senior Developer\",\"joining_date\":\"2023-01-10\",\"skills\":\"Node.js, React\",\"experience_years\":5}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/employees/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Attendance mark",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"employee_id\":1,\"date\":\"2026-12-11\",\"status\":\"present\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/attendance",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "attendance"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "List Attendance",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5000/api/attendance?date=2026-12-11",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "attendance"
+          ],
+          "query": [
+            {
+              "key": "date",
+              "value": "2026-12-11"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Leaves list",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5000/api/leaves?status=pending",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "leaves"
+          ],
+          "query": [
+            {
+              "key": "status",
+              "value": "pending"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Leave Approve",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"status\":\"approved\",\"admin_remark\":\"Approved\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/leaves/1/status",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "leaves",
+            "1",
+            "status"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AI summery",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBocm1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Njk3Nzc3NSwiZXhwIjoxNzk3MDY0MTc1fQ.Qz9bR3IBTKBvnwtrfFqWeFEKdMdNxJnbaQupgd_8fNY"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5000/api/ai/employee-summary/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "ai",
+            "employee-summary",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
